@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local / secrets (keep API keys and drafts out of the repo)
+.env
+.env.*
+/drafts-local/
+/private/
+*.local.md
